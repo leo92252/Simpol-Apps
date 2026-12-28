@@ -19,7 +19,7 @@ jobs:
         shell: bash
         run: |
           set -euo pipefail
-          gh api "repos/$GH_REPO/contents/packages/Simpol_gallery_20.apk?ref=$GITHUB_SHA" -H 'Accept: application/vnd.github.raw+json' > Simpol_gallery_20.apk
+          gh api "repos/$GH_REPO/contents/packages/Simpol_gallery_20.apk?ref=$GITHUB_SHA" --jq '.content' | base64 --decode > Simpol_gallery_20.apk
           gh release download v0.1.0-beta.2 -p 'Simpol_*_6.apk'
           cat >SHA256SUMS.txt <<'END'
           6f3528e06f23ef6fd4aaad860eabc6fb0e0b376181f08b5c0a6218423a41533b  Simpol_files_6.apk
