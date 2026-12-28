@@ -1,0 +1,38 @@
+name: Pubblica Simpol Beta 3
+on:
+  push:
+    branches: [main]
+    paths: ['.github/workflows/beta3.yml']
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  release:
+    if: github.ref == 'refs/heads/main' && github.repository == 'leo92252/Simpol-Apps'
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - name: Verifica i pacchetti firmati e pubblica la Beta 3
+        env:
+          GH_TOKEN: ${{ github.token }}
+          GH_REPO: leo92252/Simpol-Apps
+        shell: bash
+        run: |
+          set -euo pipefail
+          gh api "repos/$GH_REPO/contents/packages/Simpol_gallery_20.apk?ref=$GITHUB_SHA" -H 'Accept: application/vnd.github.raw+json' > Simpol_gallery_20.apk
+          gh release download v0.1.0-beta.2 -p 'Simpol_*_6.apk'
+          cat >SHA256SUMS.txt <<'END'
+          6f3528e06f23ef6fd4aaad860eabc6fb0e0b376181f08b5c0a6218423a41533b  Simpol_files_6.apk
+          4b3abfcc0abcd192d41e2b6780ba23f9e4e77b5afd3aeced2a92ba1aa9898408  Simpol_gallery_20.apk
+          27c39c5142442274c2bcdf838a5883425ab892cdab2f131642b69c8aea94de70  Simpol_pdf_6.apk
+          ed53cf648e53676c8de316b21272270e2b1135be418440a5af8a1a69dd3f2098  Simpol_scanner_6.apk
+          END
+          sha256sum --strict -c SHA256SUMS.txt
+          cat >notes.md <<'END'
+          **Simpol Gallery 1.10** · Quando sfogli le foto, l’immagine segue il dito e mostra l’anteprima di quella accanto. Se interrompi il gesto, la foto torna al centro. Lo zoom mantiene lo spostamento interno all’immagine.
+
+          Per aggiornare dalla 1.9, apri Menu → Aggiornamenti GitHub → Cerca → Apri GitHub e scegli **Simpol_gallery_20.apk**. Conferma l’aggiornamento in Android senza disinstallare la versione precedente.
+
+          Files, Scanner e PDF restano alla 0.6. Se hai già queste versioni non devi reinstallarle. Android 13 o successivo. Mantieni Play Protect attivo e interrompi l’installazione in caso di avvisi di sicurezza.
+          END
+          gh release create v0.1.0-beta.3 --target "$GITHUB_SHA" --title 'Simpol Apps · Beta 3 per Android' --notes-file notes.md --latest Simpol_gallery_20.apk Simpol_files_6.apk Simpol_pdf_6.apk Simpol_scanner_6.apk SHA256SUMS.txt
