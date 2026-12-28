@@ -1,5 +1,7 @@
 # Simpol Apps
 
+> **Gallery 1.8 · Download sospeso il 28 dicembre 2026.** Abbiamo ricevuto una segnalazione relativa a un avviso di Google Play Protect. La causa è in verifica. Se hai scaricato questa versione, evita di installarla. Se è già installata, disinstallala per precauzione e avvia una scansione con Play Protect. Non disattivare la protezione.
+
 **Quattro app gratuite per Android 13 e successivi** · Beta pubblica · Senza pubblicità né account Simpol
 
 Sfoglia le foto per mese, sposta un documento sul NAS, scansionalo o leggilo sul telefono. Ogni app funziona da sola. Installa soltanto quelle che ti servono.
@@ -10,7 +12,7 @@ Sfoglia le foto per mese, sposta un documento sul NAS, scansionalo o leggilo sul
 
 | App | Cosa puoi fare | Download della prima beta |
 | --- | --- | --- |
-| 🟣 **Simpol Gallery** | Scorri le foto per mese e anno, scegli gli album da tenere in primo piano e ritaglia le immagini. | [Gallery 1.8 · APK](https://github.com/leo92252/Simpol-Apps/releases/download/v0.1.0-beta.1/Simpol_gallery_18.apk) |
+| 🟣 **Simpol Gallery** | Scorri le foto per mese e anno, scegli gli album da tenere in primo piano e ritaglia le immagini. | **Download sospeso** |
 | 🔵 **Simpol Files** | Affianca due cartelle sugli schermi ampi e trasferisci file tra telefono e NAS tramite SMB 2/3. | [Files 0.5 · APK](https://github.com/leo92252/Simpol-Apps/releases/download/v0.1.0-beta.1/Simpol_files_5.apk) |
 | 🟢 **Simpol Scanner** | Acquisisci più pagine con la fotocamera, regola i contorni e salva un unico PDF. | [Scanner 0.5 · APK](https://github.com/leo92252/Simpol-Apps/releases/download/v0.1.0-beta.1/Simpol_scanner_5.apk) |
 | 🔴 **Simpol PDF** | Apri i documenti, ritrova i file recenti e riprendi la lettura dall’ultima pagina. | [PDF 0.5 · APK](https://github.com/leo92252/Simpol-Apps/releases/download/v0.1.0-beta.1/Simpol_pdf_5.apk) |
