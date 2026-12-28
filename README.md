@@ -1,8 +1,6 @@
 # Simpol Apps
 
-> **Gallery 1.8 · Download sospeso il 28 dicembre 2026.** Abbiamo ricevuto una segnalazione relativa a un avviso di Google Play Protect. La causa è in verifica. Se hai scaricato questa versione, evita di installarla. Se è già installata, disinstallala per precauzione e avvia una scansione con Play Protect. Non disattivare la protezione.
-
-**Quattro app gratuite per Android 13 e successivi** · Beta pubblica · Senza pubblicità né account Simpol
+**Quattro app gratuite per Android 13 e successivi** · Beta 2 · Senza pubblicità né account Simpol
 
 Sfoglia le foto per mese, sposta un documento sul NAS, scansionalo o leggilo sul telefono. Ogni app funziona da sola. Installa soltanto quelle che ti servono.
 
@@ -10,12 +8,14 @@ Sfoglia le foto per mese, sposta un documento sul NAS, scansionalo o leggilo sul
 
 ## Scegli la tua app
 
-| App | Cosa puoi fare | Download della prima beta |
+| App | Cosa puoi fare | Download Beta 2 |
 | --- | --- | --- |
-| 🟣 **Simpol Gallery** | Scorri le foto per mese e anno, scegli gli album da tenere in primo piano e ritaglia le immagini. | **Download sospeso** |
-| 🔵 **Simpol Files** | Affianca due cartelle sugli schermi ampi e trasferisci file tra telefono e NAS tramite SMB 2/3. | [Files 0.5 · APK](https://github.com/leo92252/Simpol-Apps/releases/download/v0.1.0-beta.1/Simpol_files_5.apk) |
-| 🟢 **Simpol Scanner** | Acquisisci più pagine con la fotocamera, regola i contorni e salva un unico PDF. | [Scanner 0.5 · APK](https://github.com/leo92252/Simpol-Apps/releases/download/v0.1.0-beta.1/Simpol_scanner_5.apk) |
-| 🔴 **Simpol PDF** | Apri i documenti, ritrova i file recenti e riprendi la lettura dall’ultima pagina. | [PDF 0.5 · APK](https://github.com/leo92252/Simpol-Apps/releases/download/v0.1.0-beta.1/Simpol_pdf_5.apk) |
+| 🟣 **Simpol Gallery** | Scorri le foto per mese e anno, scegli gli album da tenere in primo piano e ritaglia le immagini. | [Gallery 1.9 · APK](https://github.com/leo92252/Simpol-Apps/releases/download/v0.1.0-beta.2/Simpol_gallery_19.apk) |
+| 🔵 **Simpol Files** | Affianca due cartelle sugli schermi ampi e trasferisci file tra telefono e NAS tramite SMB 2/3. | [Files 0.6 · APK](https://github.com/leo92252/Simpol-Apps/releases/download/v0.1.0-beta.2/Simpol_files_6.apk) |
+| 🟢 **Simpol Scanner** | Acquisisci più pagine con la fotocamera, regola i contorni e salva un unico PDF. | [Scanner 0.6 · APK](https://github.com/leo92252/Simpol-Apps/releases/download/v0.1.0-beta.2/Simpol_scanner_6.apk) |
+| 🔴 **Simpol PDF** | Apri i documenti, ritrova i file recenti e riprendi la lettura dall’ultima pagina. | [PDF 0.6 · APK](https://github.com/leo92252/Simpol-Apps/releases/download/v0.1.0-beta.2/Simpol_pdf_6.apk) |
+
+> Gallery 1.8 rimane ritirata. Per Gallery usa la versione 1.9. Se Play Protect segnala un problema, interrompi l’installazione.
 
 ## Prima installazione
 
@@ -27,7 +27,7 @@ Sfoglia le foto per mese, sposta un documento sul NAS, scansionalo o leggilo sul
 
 ## Aggiornamenti integrati
 
-Le app controllano GitHub all’apertura, al massimo una volta ogni 24 ore dopo un controllo riuscito. Se è disponibile una nuova versione, scegli tu quando scaricarla e confermi l’installazione in Android. Non serve Simpol Update.
+Le app controllano GitHub all’apertura, ogni 24 ore dopo un controllo riuscito. Se usi Files, Scanner o PDF 0.5 puoi aggiornare direttamente dall’app senza disinstallarla. Dalla Beta 2 il pulsante **Apri GitHub** apre la pagina della release. Scegli il file APK della tua app e conferma in Android. Le app non scaricano più gli APK direttamente e non richiedono il permesso di installazione.
 
 Per cercare subito una versione o disabilitare il controllo automatico, apri **Menu → Aggiornamenti GitHub** in Gallery, **⋯ → Aggiornamenti GitHub** in Files oppure **↻** nella schermata principale di Scanner e PDF.
 
@@ -35,7 +35,7 @@ Per cercare subito una versione o disabilitare il controllo automatico, apri **M
 
 Il controllo degli aggiornamenti contatta GitHub senza inviare foto, documenti o password SMB. In Files puoi salvare le password cifrate sul dispositivo. Chi ha accesso al telefono sbloccato può usare le condivisioni salvate. Collegati solo a reti fidate.
 
-Prima di proporre l’installazione le app confrontano identificativo, versione e firma del pacchetto. Per verificare manualmente gli APK della prima beta puoi scaricare [SHA256SUMS.txt](https://github.com/leo92252/Simpol-Apps/releases/download/v0.1.0-beta.1/SHA256SUMS.txt).
+Puoi verificare le impronte degli APK della Beta 2 in [SHA256SUMS.txt](https://github.com/leo92252/Simpol-Apps/releases/download/v0.1.0-beta.2/SHA256SUMS.txt).
 
 <details>
 <summary>Impronta SHA-256 del certificato di firma delle quattro app</summary>
