@@ -10,17 +10,17 @@
 
 ## Scegli la tua app
 
-Ogni app funziona da sola su **Android 13 e successivi**. Tocca il nome dell’app che ti interessa per scaricare direttamente il suo APK della **Beta 2**.
+Ogni app funziona da sola su **Android 13 e successivi**. Tocca il nome dell’app che ti interessa per scaricare direttamente il suo APK della **Beta 3**.
 
 | Scarica APK | Cosa puoi fare |
 | :--- | :--- |
-| 🟣 **[Gallery 1.9](https://github.com/leo92252/Simpol-Apps/releases/download/v0.1.0-beta.2/Simpol_gallery_19.apk)** | **Ritrova una foto di anni fa.** Trascina il cursore per saltare da un mese all’altro. Tieni in primo piano gli album preferiti o mostra solo gli scatti della fotocamera. |
-| 🔵 **[Files 0.6](https://github.com/leo92252/Simpol-Apps/releases/download/v0.1.0-beta.2/Simpol_files_6.apk)** | **Passa dal telefono al NAS.** Apri due cartelle affiancate su tablet e pieghevoli, oppure usa le schede A e B. Copia file tra più condivisioni SMB 2 e 3. |
-| 🟢 **[Scanner 0.6](https://github.com/leo92252/Simpol-Apps/releases/download/v0.1.0-beta.2/Simpol_scanner_6.apk)** | **Trasforma più fogli in un PDF.** Fotografa le pagine, regola i contorni e salva un unico documento da condividere. |
-| 🔴 **[PDF 0.6](https://github.com/leo92252/Simpol-Apps/releases/download/v0.1.0-beta.2/Simpol_pdf_6.apk)** | **Riprendi la lettura da dove l’avevi lasciata.** Apri un manuale o un documento dai recenti e torna all’ultima pagina letta. |
+| 🟣 **[Gallery 1.10](https://github.com/leo92252/Simpol-Apps/releases/download/v0.1.0-beta.3/Simpol_gallery_20.apk)** | **Sfoglia le foto con un gesto.** Trascina la foto per vedere quella accanto, scorri per mese e anno o tieni in primo piano i tuoi album preferiti. |
+| 🔵 **[Files 0.6](https://github.com/leo92252/Simpol-Apps/releases/download/v0.1.0-beta.3/Simpol_files_6.apk)** | **Passa dal telefono al NAS.** Apri due cartelle affiancate su tablet e pieghevoli, oppure usa le schede A e B. Copia file tra più condivisioni SMB 2 e 3. |
+| 🟢 **[Scanner 0.6](https://github.com/leo92252/Simpol-Apps/releases/download/v0.1.0-beta.3/Simpol_scanner_6.apk)** | **Trasforma più fogli in un PDF.** Fotografa le pagine, regola i contorni e salva un unico documento da condividere. |
+| 🔴 **[PDF 0.6](https://github.com/leo92252/Simpol-Apps/releases/download/v0.1.0-beta.3/Simpol_pdf_6.apk)** | **Riprendi la lettura da dove l’avevi lasciata.** Apri un manuale o un documento dai recenti e torna all’ultima pagina letta. |
 
 > [!IMPORTANT]
-> **Gallery 1.8 è stata ritirata.** Usa la versione 1.9. Se Google Play Protect mostra un avviso di sicurezza, interrompi l’installazione e lascia attiva la protezione.
+> **Gallery 1.8 è stata ritirata.** Usa la versione 1.10. Se Google Play Protect mostra un avviso di sicurezza, interrompi l’installazione e lascia attiva la protezione.
 
 ## Installazione
 
@@ -52,7 +52,7 @@ Se hai Files, Scanner o PDF **0.5**, puoi passare alla **0.6** direttamente dall
 
 Il controllo degli aggiornamenti contatta GitHub senza inviare foto, documenti o password SMB. In Files puoi salvare le password cifrate sul dispositivo. Chi ha accesso al telefono sbloccato può usare le condivisioni salvate. Collegati solo a reti fidate.
 
-Confronta l’impronta SHA-256 del file scaricato con quella in [SHA256SUMS.txt della Beta 2](https://github.com/leo92252/Simpol-Apps/releases/download/v0.1.0-beta.2/SHA256SUMS.txt).
+Confronta l’impronta SHA-256 del file scaricato con quella in [SHA256SUMS.txt della Beta 3](https://github.com/leo92252/Simpol-Apps/releases/download/v0.1.0-beta.3/SHA256SUMS.txt).
 
 **Impronta SHA-256 del certificato di firma delle quattro app**
 
